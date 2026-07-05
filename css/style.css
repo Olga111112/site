@@ -4,10 +4,10 @@ h1{
 nav a{
 	text-aling:center;
 	front-size:18px;
-	background-color:#8da2ba;
+	background-color: #ffffff;
 }
 header{
-	background-color:#b6c7db;
+	background: radial-gradient(circle, #acc0d6 45%, rgb(130, 136, 171) 82%, rgb(112, 124, 145) 95%);s
 	text-align:center;
 	padding:18px;
 }
@@ -30,3 +30,45 @@ img{
 	height:540px;
 	width:540px;
 }
+.card{
+    width: 250px;
+	background:#64768c;
+	padding:15 px;
+	text-align: center;
+	border-radius: 10px;
+}
+.cards{
+		display: flex;
+		flex-wrap: wrap;
+		gap:20px;
+		justify-content: center;
+	}
+.card img{
+	width: 100%;
+	border-radius: 10px;
+	height: auto;
+}
+.btn{
+	display: block;
+	background:#58687b93;
+padding: 8px 16px;
+border-radius: 6px;
+text-decoration: none;
+}
+.btn:hover{
+	background: #30465dc0;
+}
+.about{
+		display: flex;
+		flex-wrap: wrap;
+		gap:20px;
+		justify-content: center;
+	}
+.about img{
+	width: 300px;
+	border-radius: 10px;
+	height: auto;
+}
+
+
+
